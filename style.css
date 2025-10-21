@@ -1,0 +1,199 @@
+@font-face {
+    font-family: nohemi;
+    src: url(fonts/Nohemi-ExtraLight.ttf);
+}
+
+@font-face {
+    font-family: bebas;
+    src: url(fonts/BebasNeue-Regular.ttf);
+}
+
+@font-face {
+    font-family:fritz;
+    src: url(fonts/Fritz.ttf);
+}
+
+body{
+    /* background-color: rgb(0, 0, 0); */
+    background-size: cover; 
+    border: 1px solid rgb(48, 48, 48);
+    border-radius: 50px 50px 0px 0px;
+    height: fit-content;
+    background-image: url("space_stars_starry_sky_165173_3840x2160.jpg");
+}
+
+
+
+/* the navbar */
+
+
+.navbar{
+    height: 100px;
+    
+    /* Slightly darker and more opaque base background */
+    background-color: rgba(0, 0, 0, 0.65);
+    
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    border-radius: 50px 50px 0px 0px;
+
+    /* Enhanced Cyan Glow for Sci-Fi Panel Look */
+    box-shadow: 
+        0 0 15px 5px #00FFFF, /* Outer Glow */
+        inset 0px 0px 25px 5px rgba(0, 255, 255, 0.6); /* Enhanced Inner Glow/Panel Depth */
+    
+    /* Thick, bright cyan bottom border */
+    border-bottom: 3px solid #00FFFF;
+
+    /* Added transition for smooth hover effect */
+    transition: all 0.4s ease-in-out;
+}
+
+.navbar:hover {
+    /* Subtle hover effect to increase the inner intensity */
+    box-shadow: 
+        0 0 20px 7px #00FFFF, 
+        inset 0px 0px 35px 8px rgba(0, 255, 255, 0.8);
+    background-color: rgba(0, 0, 0, 0.8); /* Darken base slightly */
+}
+
+
+
+#home{
+    height: 45px;
+    width: 170px;
+    background-color: rgba(0, 255, 255, 0.1);
+    color: #FFFFFF;
+    text-shadow: 0 0 5px #00FFFF, 0 0 10px rgba(0, 255, 255, 0.5); 
+    border-radius: 25px;
+    font-family: fritz;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    border: 2px solid #00FFFF;
+    box-shadow: 
+        0 0 12px 3px #00FFFF,
+        inset 0 0 8px 2px rgba(0, 0, 0, 0.8);
+    transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+#home:hover {
+    background-color: rgba(0, 255, 255, 0.3);
+    box-shadow: 
+        0 0 20px 5px #00FFFF, 
+        inset 0 0 10px 3px rgba(0, 0, 0, 0.6);
+    transform: scale(1.08); 
+    border-color: #79FFFF;
+}
+
+/* --- New Sci-Fi Retro Styling for #logo --- */
+#logo{
+    height: 45px;
+    width: 170px;
+    background-color: rgba(0, 255, 255, 0.1);
+    color: #FFFFFF;
+    text-shadow: 0 0 5px #00FFFF, 0 0 10px rgba(0, 255, 255, 0.5); 
+    border-radius: 25px;
+    font-family: fritz;
+    display: flex;
+    justify-content:center ;
+    align-items: center;
+    font-size: 30px;
+    border: 2px solid #00FFFF;
+    box-shadow: 
+        0 0 12px 3px #00FFFF, 
+        inset 0 0 8px 2px rgba(0, 0, 0, 0.8);
+    transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+#logo:hover {
+    background-color: rgba(0, 255, 255, 0.3);
+    box-shadow: 
+        0 0 20px 5px #00FFFF, 
+        inset 0 0 10px 3px rgba(0, 0, 0, 0.6);
+    transform: scale(1.08); 
+    border-color: #79FFFF;
+}
+
+
+/* --- New Sci-Fi Retro Styling for #store --- */
+#store{
+    height: 45px;
+    width: 170px;
+    background-color: rgba(0, 255, 255, 0.1);
+    color: #FFFFFF;
+    text-shadow: 0 0 5px #00FFFF, 0 0 10px rgba(0, 255, 255, 0.5); 
+    border-radius: 25px;
+    font-family: fritz;
+    display: flex;
+    justify-content:center ;
+    align-items: center;
+    font-size: 30px;
+    border: 2px solid #00FFFF;
+    box-shadow: 
+        0 0 12px 3px #00FFFF, 
+        inset 0 0 8px 2px rgba(0, 0, 0, 0.8);
+    transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+#store:hover {
+    background-color: rgba(0, 255, 255, 0.3);
+    box-shadow: 
+        0 0 20px 5px #00FFFF, 
+        inset 0 0 10px 3px rgba(0, 0, 0, 0.6);
+    transform: scale(1.08); 
+    border-color: #79FFFF;
+}
+
+
+ /* MAIN BODY OF THE WEBSITE CONTAINING THE TEXT AND DISCRPTION */
+
+ .mainbody{
+    height: 730px;
+    background-blend-mode:luminosity ;
+    width: 100;
+    background-color: lightblue;
+    background-image: url(upscalemedia-transformed.png) ;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+     box-shadow: 
+        0 0 15px 5px #00FFFF, /* Outer Glow */
+        inset 0px 0px 25px 5px rgba(0, 255, 255, 0.6); /* Enhanced Inner Glow/Panel Depth */
+    z-index: 999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+ }
+
+
+#launchbtn{
+    height: 70px;
+    width: 350px;
+    display: flex;
+    border-radius: 8px;
+    font-size: 22px;
+    font-weight: 300;
+    color: #FFFFFF;
+    background-color: rgba(0, 255, 255, 0.2);
+    margin-top: 40vh;
+    box-shadow: 
+        0 0 15px 3px #00FFFF, /* Outer Glow */
+        inset 0 0 10px 1px rgba(0, 0, 0, 0.7); /* Inner Shadow/Bevel */
+    border: 3px solid #00FFFF;
+    border-style: solid;
+    justify-content: center;
+    align-items: center;
+/* Add text glow */
+    text-shadow: 0 0 8px #00FFFF, 0 0 15px #00FFFF;
+/* Add a subtle interactive hover effect */
+    transition: all 0.2s ease-in-out;
+}
+
+#launchbtn:hover {
+    background-color: rgba(0, 255, 255, 0.4);
+    box-shadow: 
+        0 0 25px 5px #00FFFF,
+        inset 0 0 15px 3px rgba(0, 0, 0, 0.5);
+    transform: translateY(-2px);
+}
